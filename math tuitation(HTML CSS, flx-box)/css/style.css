@@ -1,0 +1,263 @@
+body
+{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+#container
+{
+  /* width:1350px;  */
+  /* border: 2px red solid;  */
+  width: 100%;
+  margin: 0px auto;
+  /* background-image: url(../download.jpeg); */
+  /* background-repeat: no-repeat; */
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+
+  
+}
+#header
+{
+ /* height: 100px; */
+ padding:10px 0px;
+ display: flex;
+ flex-wrap: wrap;
+
+}
+#logo
+{
+    /* float:left; */
+    flex: 50%;
+}
+#logo h1 a
+{
+    text-decoration: none;
+    font-size: 50px;
+    font-weight: bold;
+    color: hotpink;
+}
+#searchbox
+{
+       /* float: right; */
+       flex: 35%;
+
+       /* background-color: #0080ff; */
+       background: linear-gradient(#a6ad89,#0080ff);
+       width: 500px;
+       height: 50px;
+       padding: 20px;
+       border: 1px black solid;
+       border-radius: 6px;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+}
+.search
+{
+    float: left;
+    /* margin-left: 700px; */
+    width:300px;
+    padding:5px;
+    font-size: 15px;
+    color:#514141;
+    border: none;
+    border-radius: 6px;
+    border: 2px solid black;
+    background:#fff url(../css/images/search-icon-png-13.jpg)  no-repeat right;
+}
+.submit
+{
+    float: right;
+    padding: 5px;
+    font-weight: bold;
+    color: aliceblue;
+    background-color: #bb1b66;
+    border:1px black solid;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+#menu
+{
+    /* height: 30px; */
+    /* background-color: #0080ff; */
+     background: linear-gradient(#bb7e7e,#0080ff);
+    padding: 50pxpx 0px;
+    border-radius: 6px;
+    display: flex;
+    flex-wrap:wrap;
+    /* justify-content: center;
+    align-items: center; */
+
+
+}
+#menu a
+{
+    padding:0px 75px ;
+    height: 40px;
+    text-decoration: none;
+    color: antiquewhite;
+    line-height: 30px;
+    text-transform: capitalize;
+    border-right: 1px solid antiquewhite;
+    font-size: 15px;
+
+}
+#menu a:last-child
+{
+    border-right:none ;
+}
+#menu a.log
+{
+    color: rgb(165, 42, 42);
+}
+#menu a:hover,#menu a.active
+{
+    font-size: 19px;
+    color: #ec3535;
+    font-weight: bold;
+}
+/* small screen menu setting */
+@media screen and (max-width:700) 
+{
+    #menu
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+    #menu a
+    {
+        border-right: none;
+    }
+}
+#intro
+{
+    /* background-color: #6499ce; */
+       background: linear-gradient(#e4f2b9,#0080ff);
+    padding:30px;
+    margin: 15px 0px;
+    border-radius: 6px
+
+}
+#intro h3
+{
+    font-size: 50px;
+    color: #000022;
+}
+#intro p
+{
+    font-size: 25;
+    text-align: justify;
+    color: #2b2a33;
+}
+.sidebar
+{
+    /* height: 500px;
+    width: 600px; */
+    height: 100%;
+    width: 100%;
+    border: 2px solid #0080ff;
+    border-radius: 20px;
+    padding: 10px 30px;
+    flex: 50%;
+}
+.r1
+{
+    display: flex;
+    gap: 6rem;
+}
+.ram ul li a
+{
+    text-decoration: none;
+}
+.ram
+{
+    border: blue solid 2px;
+    border-radius: 10px;
+    height: 500px;
+    width: 600px;
+    
+}
+.ram h3
+{
+padding: 10px;
+margin: 20px;
+font-size: 30px;
+}
+#lefttsidebar
+{
+    float:left;
+}
+.sham h3
+{
+    padding: 10px;
+margin: 20px;
+font-size: 30px;
+}
+.sham
+{
+    float:right;
+    border: blue 2px solid;
+     border: blue solid 2px;
+    border-radius: 10px;
+    height: 500px;
+    width: 600px;
+    float: right;
+
+    
+}
+.sham ul li
+{
+    padding: 10px;
+    margin:10px;
+     list-style-type:square;
+}
+.sham ul li a
+{
+    text-decoration: none;
+    font-size: 18px;
+     color: #514141;
+   
+
+}
+.ram ul li 
+{
+     padding: 10px;
+    margin:1px;
+    list-style-type:square;
+   
+}
+.ram ul li a
+{
+     color: #514141;
+}
+.ram ul li a:hover
+{
+    color: #0080ff;
+    font-size: 22px;
+    font-weight: bold;
+}
+.sham ul li a:hover
+{
+    color: #0080ff;
+    font-size: 22px;
+    font-weight: bold;
+}
+#footer
+{
+    background:linear-gradient(#171b04,#0080ff) ;
+    padding: 10px 30px;
+    margin-top: 15px;
+    border: 1px black solid;
+    border-radius: 10px;
+
+}
+#footer p
+{
+    text-align: center;
+    color: #fff;
+    padding-top: 15px;
+}
+
